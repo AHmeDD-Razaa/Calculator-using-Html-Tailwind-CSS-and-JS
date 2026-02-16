@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container mx-auto">
+        <div class="flex justify-center items-center">
+            <div class="w-medium bg-amber-200 p-15 w-[400px] h-[950px] rounded-[50px]  ">
+                <h2 class="text-4xl font-bold uppercase text-center mb-10">Calculator</h2>
+                <div class="flex justify-center items-center mb-10">
+                    <input type="text" 
+                        class="bg-orange-500 border-4 border-yellow-400 p-5 outline-0 text-white text-2xl font-bold w-[400px] rounded-xl" />
+                </div>
+                <div class="flex  gap-x-10">
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">c</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">%</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">.</button>
+                </div>
+
+                <div class="flex mt-10 gap-x-10">
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">1</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">2</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">3</button>
+                </div>
+                <div class="mt-10 flex  gap-x-10">
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">4</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">5</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">6</button>
+                </div>
+                <div class=" mt-10 flex  gap-x-10">
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">7</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">8</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">9</button>
+                </div>
+                <div class=" mt-10 flex  gap-x-10">
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">+</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">-</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">0</button>
+                </div>
+                <div class=" mt-10 flex  gap-x-10">
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">*</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">/</button>
+                    <button
+                        class="border-4 border-yellow-400 buttons flex justify-center items-center w-20 h-20 bg-amber-50 text-black text-4xl font-bold cursor-pointer hover:shadow-2xl  p-3 rounded-[20px]">=</button>
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+    <script src="calculator.js"></script>
+
+</body>
+
+</html>
